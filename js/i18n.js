@@ -114,7 +114,33 @@
       "footer.privacy": "Privacidad",
       "footer.terms": "Términos",
       "footer.contact": "Contacto",
-      "footer.copy": "Propiedad y operado por GGGAM Enterprises LLC"
+      "footer.copy": "Propiedad y operado por GGGAM Enterprises LLC",
+      "meta.delete": "Eliminar Cuenta - TuMax",
+      "footer.delete": "Eliminar cuenta",
+      "delete.h1": "Eliminar Cuenta y Datos",
+      "delete.updated": "Última actualización: 8 de diciembre de 2026",
+      "delete.intro": "Esta página explica cómo eliminar tu cuenta de TuMax (app de GGGAM Enterprises LLC) y qué datos se eliminan.",
+      "delete.h2app": "Opción 1: Eliminar desde la app (inmediato)",
+      "delete.app1": "Abre la app TuMax e inicia sesión.",
+      "delete.app2": "Ve a <strong>Ajustes</strong>.",
+      "delete.app3": "Toca <strong>Cancelar Cuenta</strong> y confirma la eliminación.",
+      "delete.h2mail": "Opción 2: Solicitar por correo electrónico",
+      "delete.mail1": "<strong>Envía un correo electrónico</strong> a <a href=\"mailto:main@tumaxapp.com\">main@tumaxapp.com</a> con el asunto \"Solicitud de Eliminación de Cuenta\"",
+      "delete.mail2": "<strong>Incluye</strong> la dirección de correo electrónico asociada a tu cuenta y una confirmación de que deseas eliminarla permanentemente",
+      "delete.mail3": "<strong>Espera nuestra confirmación</strong>: procesaremos tu solicitud dentro de 30 días",
+      "delete.h2removed": "Datos que se Eliminarán",
+      "delete.liAccount": "Los datos de tu cuenta en nuestros servidores (correo electrónico, nombre, perfil y datos de inicio de sesión)",
+      "delete.liCoach": "Tus conversaciones guardadas con el coach de IA (solicitamos a OpenAI que las elimine)",
+      "delete.liPurchase": "Tu perfil de compras en RevenueCat (solicitamos su eliminación)",
+      "delete.liDevice": "Tus fotos y resultados de escaneos se guardan solo en tu dispositivo; puedes borrarlos eliminando tus escaneos o desinstalando la app",
+      "delete.h2kept": "Datos que se Pueden Retener",
+      "delete.liStore": "<strong>Compras:</strong> Apple App Store y Google Play conservan sus propios registros de compra según sus políticas",
+      "delete.liLegal": "<strong>Obligaciones legales:</strong> podemos conservar la información mínima que la ley nos exija, durante el tiempo que la ley lo requiera",
+      "delete.liBackup": "<strong>Copias de seguridad:</strong> los datos en copias de seguridad se aíslan y se eliminan en el siguiente ciclo de borrado",
+      "delete.warn": "<strong>⚠️ Importante:</strong> La eliminación de tu cuenta es permanente. Eliminar la cuenta no cancela una suscripción activa: cancélala en App Store o Google Play.",
+      "delete.contact": "¿Preguntas? Escríbenos a <a href=\"mailto:main@tumaxapp.com\">main@tumaxapp.com</a>.",
+      "delete.cta": "Solicitar Eliminación de Cuenta",
+      "delete.mailSubject": "Solicitud de Eliminación de Cuenta"
     },
     en: {
       "meta.home": "TuMax — Maximize your potential",
@@ -202,7 +228,33 @@
       "footer.privacy": "Privacy",
       "footer.terms": "Terms",
       "footer.contact": "Contact",
-      "footer.copy": "Owned and operated by GGGAM Enterprises LLC"
+      "footer.copy": "Owned and operated by GGGAM Enterprises LLC",
+      "meta.delete": "Delete Account - TuMax",
+      "footer.delete": "Delete account",
+      "delete.h1": "Delete Account and Data",
+      "delete.updated": "Last updated: December 8, 2026",
+      "delete.intro": "This page explains how to delete your TuMax account (an app by GGGAM Enterprises LLC) and which data is deleted.",
+      "delete.h2app": "Option 1: Delete in the app (immediate)",
+      "delete.app1": "Open the TuMax app and sign in.",
+      "delete.app2": "Go to <strong>Settings</strong>.",
+      "delete.app3": "Tap <strong>Delete Account</strong> and confirm.",
+      "delete.h2mail": "Option 2: Request by email",
+      "delete.mail1": "<strong>Send an email</strong> to <a href=\"mailto:main@tumaxapp.com\">main@tumaxapp.com</a> with the subject \"Account Deletion Request\"",
+      "delete.mail2": "<strong>Include</strong> the email address linked to your account and confirmation that you want it permanently deleted",
+      "delete.mail3": "<strong>Wait for our confirmation</strong>: we will process your request within 30 days",
+      "delete.h2removed": "Data we delete",
+      "delete.liAccount": "Your account data on our servers (email, name, profile and sign-in data)",
+      "delete.liCoach": "Your saved AI coach conversations (we ask OpenAI to delete them)",
+      "delete.liPurchase": "Your RevenueCat purchase profile (we request its deletion)",
+      "delete.liDevice": "Your photos and scan results are stored only on your device; remove them by deleting your scans or uninstalling the app",
+      "delete.h2kept": "Data that may be retained",
+      "delete.liStore": "<strong>Purchases:</strong> the Apple App Store and Google Play keep their own purchase records under their own policies",
+      "delete.liLegal": "<strong>Legal obligations:</strong> we may keep the minimum information the law requires, for as long as it requires",
+      "delete.liBackup": "<strong>Backups:</strong> data in backups is isolated and removed in the next deletion cycle",
+      "delete.warn": "<strong>⚠️ Important:</strong> Account deletion is permanent. Deleting your account does not cancel an active subscription: cancel it in the App Store or Google Play.",
+      "delete.contact": "Questions? Email us at <a href=\"mailto:main@tumaxapp.com\">main@tumaxapp.com</a>.",
+      "delete.cta": "Request account deletion",
+      "delete.mailSubject": "Account Deletion Request"
     },
     pt: {
       "meta.home": "TuMax — Maximize seu potencial",
@@ -290,7 +342,33 @@
       "footer.privacy": "Privacidade",
       "footer.terms": "Termos",
       "footer.contact": "Contato",
-      "footer.copy": "Propriedade e operação de GGGAM Enterprises LLC"
+      "footer.copy": "Propriedade e operação de GGGAM Enterprises LLC",
+      "meta.delete": "Excluir Conta - TuMax",
+      "footer.delete": "Excluir conta",
+      "delete.h1": "Excluir Conta e Dados",
+      "delete.updated": "Última atualização: 8 de dezembro de 2026",
+      "delete.intro": "Esta página explica como excluir sua conta do TuMax (app da GGGAM Enterprises LLC) e quais dados são excluídos.",
+      "delete.h2app": "Opção 1: Excluir pelo app (imediato)",
+      "delete.app1": "Abra o app TuMax e entre na sua conta.",
+      "delete.app2": "Vá em <strong>Configurações</strong>.",
+      "delete.app3": "Toque em <strong>Cancelar Conta</strong> e confirme a exclusão.",
+      "delete.h2mail": "Opção 2: Pedir por e-mail",
+      "delete.mail1": "<strong>Envie um e-mail</strong> para <a href=\"mailto:main@tumaxapp.com\">main@tumaxapp.com</a> com o assunto \"Pedido de exclusão de conta\"",
+      "delete.mail2": "<strong>Inclua</strong> o e-mail associado à sua conta e a confirmação de que deseja excluí-la permanentemente",
+      "delete.mail3": "<strong>Aguarde nossa confirmação</strong>: processaremos seu pedido em até 30 dias",
+      "delete.h2removed": "Dados que serão excluídos",
+      "delete.liAccount": "Os dados da sua conta em nossos servidores (e-mail, nome, perfil e dados de login)",
+      "delete.liCoach": "Suas conversas salvas com o coach de IA (pedimos à OpenAI que as exclua)",
+      "delete.liPurchase": "Seu perfil de compras no RevenueCat (pedimos a exclusão)",
+      "delete.liDevice": "Suas fotos e resultados de análises ficam apenas no seu dispositivo; apague-os excluindo as análises ou desinstalando o app",
+      "delete.h2kept": "Dados que podem ser mantidos",
+      "delete.liStore": "<strong>Compras:</strong> a Apple App Store e o Google Play mantêm seus próprios registros de compra conforme suas políticas",
+      "delete.liLegal": "<strong>Obrigações legais:</strong> podemos manter as informações mínimas exigidas por lei, pelo tempo exigido",
+      "delete.liBackup": "<strong>Backups:</strong> dados em backups ficam isolados e são removidos no próximo ciclo de exclusão",
+      "delete.warn": "<strong>⚠️ Importante:</strong> A exclusão da conta é permanente. Excluir a conta não cancela uma assinatura ativa: cancele-a na App Store ou no Google Play.",
+      "delete.contact": "Dúvidas? Escreva para <a href=\"mailto:main@tumaxapp.com\">main@tumaxapp.com</a>.",
+      "delete.cta": "Solicitar exclusão de conta",
+      "delete.mailSubject": "Pedido de exclusão de conta"
     }
   };
 
@@ -376,6 +454,12 @@
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
 
+    var mailCta = document.querySelector("[data-delete-mail]");
+    if (mailCta) {
+      mailCta.href =
+        "mailto:main@tumaxapp.com?subject=" +
+        encodeURIComponent(t(lang, "delete.mailSubject"));
+    }
     var header = document.querySelector(".site-header");
     var toggle = document.querySelector(".nav-toggle");
     if (header && toggle) {

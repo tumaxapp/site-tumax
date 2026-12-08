@@ -822,3 +822,38 @@ a {
     justify-content: center;
   }
 }
+
+.delete-box {
+  background: var(--surface);
+  padding: 4px 24px 12px;
+  border-radius: 16px;
+  margin: 24px 0;
+  border: 1px solid var(--line);
+}
+
+.delete-warn {
+  background: rgba(244, 161, 15, 0.08);
+  padding: 16px;
+  border-radius: 12px;
+  margin: 30px 0;
+  border-left: 4px solid var(--orange);
+}
+
+.delete-warn p {
+  margin: 0;
+}
+
+.delete-actions {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.content-page a.delete-cta {
+  display: inline-block;
+  background: var(--orange);
+  color: var(--bg);
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: var(--radius-pill);
+  font-weight: 700;
+}
