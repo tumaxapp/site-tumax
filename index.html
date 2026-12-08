@@ -1,51 +1,256 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-page="home">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TuMax</title>
-    <link rel="icon" type="image/x-icon" href="images/Vector SVG File_App store 1.ico">
+    <title>TuMax — Maximiza tu potencial</title>
+    <meta name="description" content="TuMax analiza tu rostro, cuerpo y estilo, y te da una rutina de mejora personalizada con un coach de IA." data-i18n-attr="content:meta.description">
+    <meta name="theme-color" content="#0B0F14">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;0,9..40,800;1,9..40,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        var SUPPORTED = { es: 1, en: 1, pt: 1 };
+        function normalize(code) {
+          var value = (code || "").toLowerCase();
+          if (value.indexOf("pt") === 0) return "pt";
+          if (value.indexOf("es") === 0) return "es";
+          if (value.indexOf("en") === 0) return "en";
+          return "";
+        }
+        var lang = "";
+        try {
+          lang = normalize(new URLSearchParams(location.search).get("lang"));
+        } catch (e) {}
+        if (!SUPPORTED[lang]) {
+          try { lang = normalize(localStorage.getItem("tumax-lang")); } catch (e2) {}
+        }
+        if (!SUPPORTED[lang]) {
+          var list = navigator.languages && navigator.languages.length
+            ? navigator.languages
+            : [navigator.language || ""];
+          for (var i = 0; i < list.length && !SUPPORTED[lang]; i++) {
+            lang = normalize(list[i]);
+          }
+        }
+        if (!SUPPORTED[lang]) lang = "es";
+        document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
+        document.documentElement.setAttribute("data-lang", lang);
+      })();
+    </script>
 </head>
 <body>
-    <header class="main-header">
-        <div class="logo">TuMax</div>
-        <nav class="main-nav">
-            <a href="terminos-de-uso.html">Términos de Uso</a>
-            <a href="politica-de-privacidad.html">Política de Privacidad</a>
-            <a href="mailto:main@tumaxapp.com">Contáctanos</a>
-        </nav>
+    <header class="site-header">
+        <div class="header-bar">
+            <a href="index.html" class="brand">
+                <img src="images/TuMax Logo.png" alt="TuMax">
+                <span>TuMax</span>
+            </a>
+            <div class="header-end">
+                <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.label">
+                    <button type="button" data-set-lang="es" aria-pressed="true">ES</button>
+                    <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+                    <button type="button" data-set-lang="pt" aria-pressed="false">PT</button>
+                </div>
+                <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-i18n-attr="aria-label:nav.open">
+                    <span></span>
+                </button>
+            </div>
+            <nav class="site-nav">
+                <a href="terminos-de-uso.html" data-i18n="nav.terms">Términos</a>
+                <a href="politica-de-privacidad.html" data-i18n="nav.privacy">Privacidad</a>
+                <a href="mailto:main@tumaxapp.com" data-i18n="nav.contact">Contacto</a>
+            </nav>
+        </div>
     </header>
-    <main class="center-content">
-        <div class="app-logo-container">
-            <img src="images/TuMax Logo.png" alt="TuMax Logo" class="app-logo">
-        </div>
-        <h1 class="main-title">TuMax</h1>
-        <div class="subtitle">MAXIMIZA TU POTENCIAL</div>
-        <div class="app-badges-container">
-            <a href="#" class="app-store-link">
-                <img src="images/Download_on_the_App_Store_Badge_ES_RGB_wht_100217.png" alt="Consíguelo en el App Store" class="app-store-badge">
-            </a>
-            <a href="#" class="google-play-link">
-                <img src="images/GetItOnGooglePlay_Badge_Print_color_Spanish.png" alt="Get it on Google Play" class="google-play-badge">
-            </a>
-        </div>
-        <div class="social-icons">
-            <a href="https://www.instagram.com/tumax/" aria-label="Instagram" target="_blank" rel="noopener">
-                <img src="images/instagram-svgrepo-com-white copy.svg" alt="Instagram" class="icon">
-            </a>
-            <a href="https://www.tiktok.com/@tumax?lang=es" aria-label="TikTok" target="_blank" rel="noopener">
-                <img src="images/tiktok-outline-svgrepo-com-white copy.svg" alt="TikTok" class="icon">
-            </a>
-        </div>
+
+    <main>
+        <section class="wrap hero">
+            <div>
+                <p class="eyebrow" data-i18n="hero.eyebrow">MAXIMIZA TU POTENCIAL</p>
+                <h1 data-i18n="hero.title">Descubre tu puntuación y empieza a mejorar</h1>
+                <p class="lede" data-i18n="hero.lede">Sube unos selfies y TuMax analiza tu rostro, cuerpo y estilo. Recibe tus puntuaciones, una rutina personalizada y un coach de IA que responde tus dudas.</p>
+                <div class="cta-row">
+                    <a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6782212658" target="_blank" rel="noopener noreferrer">
+                        <img src="images/badges/apple-es.svg" data-badge="apple" alt="Consíguelo en el App Store" data-i18n-attr="alt:store.app">
+                    </a>
+                    <a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.tumaxapp.tumax" target="_blank" rel="noopener noreferrer">
+                        <img src="images/badges/play-es.png" data-badge="play" alt="Consíguelo en Google Play" data-i18n-attr="alt:store.play">
+                    </a>
+                </div>
+                <p class="social-proof" data-i18n="hero.proof">Con la confianza de más de 10,000 personas</p>
+            </div>
+            <div class="mock-card">
+                <div class="phone" role="region" aria-roledescription="carrusel" aria-label="Pantallas de TuMax" data-i18n-attr="aria-roledescription:phone.role,aria-label:phone.label">
+                    <div class="phone-track">
+                        <div class="phone-slide">
+                            <div class="screen">
+                                <p class="screen-kicker" data-i18n="screen.ratings.kicker">SUBE DE NIVEL</p>
+                                <h3 class="screen-title" data-i18n="screen.ratings.title">Obtén tus puntuaciones</h3>
+                                <div class="score-grid">
+                                    <div class="score"><span data-i18n="score.overall">General</span><strong>71</strong><i class="bar mid" style="--v:71%"></i></div>
+                                    <div class="score"><span data-i18n="score.potential">Potencial</span><strong>92</strong><i class="bar high" style="--v:92%"></i></div>
+                                    <div class="score"><span data-i18n="score.jawline">Mandíbula</span><strong>53</strong><i class="bar low" style="--v:53%"></i></div>
+                                    <div class="score"><span data-i18n="score.masculinity">Masculinidad</span><strong>83</strong><i class="bar high" style="--v:83%"></i></div>
+                                    <div class="score"><span data-i18n="score.skin">Calidad de piel</span><strong>64</strong><i class="bar mid" style="--v:64%"></i></div>
+                                    <div class="score"><span data-i18n="score.cheekbones">Pómulos</span><strong>73</strong><i class="bar mid" style="--v:73%"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="phone-slide">
+                            <div class="screen">
+                                <p class="screen-kicker" data-i18n="screen.coach.kicker">TU COACH</p>
+                                <h3 class="screen-title" data-i18n="screen.coach.title">Tu coach de mejora</h3>
+                                <div class="chat">
+                                    <p class="bubble ai" data-i18n="screen.coach.m1">¡Hola! Soy tu coach personal de looksmaxxing. ¿Qué quieres aprender?</p>
+                                    <p class="bubble me" data-i18n="screen.coach.m2">¿Cómo puedo ser más atractivo?</p>
+                                    <p class="bubble ai" data-i18n="screen.coach.m3">Ser más atractivo implica varios pasos. Puedes empezar mejorando tu piel, mandíbula y hábitos diarios.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="phone-slide">
+                            <div class="screen">
+                                <p class="screen-kicker" data-i18n="screen.routine.kicker">DIARIO</p>
+                                <h3 class="screen-title" data-i18n="screen.routine.title">Tu rutina de mejora</h3>
+                                <ol class="routine">
+                                    <li><small data-i18n="routine.p1">PRIMERA PRIORIDAD</small><span data-i18n="routine.i1">Reduce tu porcentaje de grasa corporal</span></li>
+                                    <li><small data-i18n="routine.p2">SEGUNDA PRIORIDAD</small><span data-i18n="routine.i2">Crecer una barba más poblada</span></li>
+                                    <li><small data-i18n="routine.p3">HAZ ESTO TERCERO</small><span data-i18n="routine.i3">Salud de labios</span></li>
+                                    <li><small data-i18n="routine.p4">HAZ ESTO CUARTO</small><span data-i18n="routine.i4">Estilizado de rostro corazón</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="phone-slide">
+                            <div class="screen">
+                                <p class="screen-kicker" data-i18n="screen.select.kicker">ESCANEAR</p>
+                                <h3 class="screen-title" data-i18n="screen.select.title">Selecciona tu escaneo</h3>
+                                <ul class="scan-list">
+                                    <li data-i18n="scan.basic">Análisis Facial</li>
+                                    <li data-i18n="scan.attractive">¿Quién es el más atractivo?</li>
+                                    <li data-i18n="scan.colorStyle">Análisis de color y estilo</li>
+                                    <li data-i18n="scan.ten">Tú como un 10/10</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap section">
+            <div class="section-head">
+                <h2 data-i18n="modes.title">Elige tu escaneo</h2>
+                <p data-i18n="modes.sub">Cuatro análisis reales de la app. Empieza por tu rostro y ve más allá.</p>
+            </div>
+            <div class="modes" role="list">
+                <button class="mode is-active" type="button">
+                    <strong data-i18n="scan.basic">Análisis Facial</strong>
+                    <span data-i18n="mode.basicBody">Puntuaciones de tu rostro: mandíbula, piel, pómulos, potencial y más.</span>
+                </button>
+                <button class="mode" type="button">
+                    <strong data-i18n="scan.attractive">¿Quién es el más atractivo?</strong>
+                    <span data-i18n="mode.attractiveBody">Sube una foto de grupo y descubre cómo se ubica cada uno.</span>
+                </button>
+                <button class="mode" type="button">
+                    <strong data-i18n="scan.colorStyle">Análisis de color y estilo</strong>
+                    <span data-i18n="mode.colorStyleBody">Los colores, cortes y estilos que mejor te quedan.</span>
+                </button>
+                <button class="mode" type="button">
+                    <strong data-i18n="scan.ten">Tú como un 10/10</strong>
+                    <span data-i18n="mode.tenBody">Mira tu mejor versión y lo que te falta para llegar.</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="wrap section">
+            <div class="section-head">
+                <h2 data-i18n="features.title">Aprende más sobre ti</h2>
+                <p data-i18n="features.sub">Rutinas personalizadas según tus resultados de escaneo.</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <strong data-i18n="feature.skin">Consigue piel más clara</strong>
+                    <span data-i18n="feature.skinBody">Rutinas de skincare adaptadas a tu análisis facial.</span>
+                </div>
+                <div class="feature">
+                    <strong data-i18n="feature.jaw">Define tu mandíbula</strong>
+                    <span data-i18n="feature.jawBody">Ejercicios y consejos de grooming para rasgos más marcados.</span>
+                </div>
+                <div class="feature">
+                    <strong data-i18n="feature.routine">Construye tu rutina diaria</strong>
+                    <span data-i18n="feature.routineBody">Registra hábitos en tu diario y mantén la constancia.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap section">
+            <div class="section-head">
+                <h2 data-i18n="faq.title">Preguntas frecuentes</h2>
+                <p data-i18n="faq.sub">Lo esencial para empezar a usarla con confianza.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button type="button" data-i18n="faq.q1">¿Cómo funciona el escaneo?</button>
+                    <div class="faq-body" data-i18n="faq.a1">Sube selfies de frente y de perfil siguiendo las instrucciones de la app. TuMax analiza tus rasgos y te muestra tus puntuaciones y una rutina ordenada por prioridad.</div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" data-i18n="faq.q2">¿Qué incluye mi rutina?</button>
+                    <div class="faq-body" data-i18n="faq.a2">Pasos ordenados por prioridad según tus resultados: piel, mandíbula, cabello y barba, grasa corporal, músculo y estilo. Los registras en tu diario para ver tu progreso.</div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" data-i18n="faq.q3">¿Qué puedo preguntarle al coach?</button>
+                    <div class="faq-body" data-i18n="faq.a3">Lo que quieras sobre looksmaxxing, fitness, skincare, mandíbula y hábitos. También puedes adjuntar una imagen a tu pregunta.</div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" data-i18n="faq.q4">¿Es gratis?</button>
+                    <div class="faq-body" data-i18n="faq.a4">Puedes descargar la app y empezar gratis. Para ver todos tus resultados, el coach y las rutinas completas puedes suscribirte a TuMax Pro o hacer una recarga única desde la app.</div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" data-i18n="faq.q5">¿Qué pasa con mis fotos y mi privacidad?</button>
+                    <div class="faq-body" data-i18n-html="faq.a5">Tus fotos se usan para analizar tu escaneo. Puedes eliminar tu cuenta y tus datos desde Ajustes en la app. Si tienes dudas, escríbenos a <a href="mailto:main@tumaxapp.com">main@tumaxapp.com</a> o revisa la <a href="politica-de-privacidad.html">política de privacidad</a>.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wrap section">
+            <div class="cta-band">
+                <h2 data-i18n="cta.title">Empieza a maximizar tu potencial hoy</h2>
+                <p data-i18n="cta.sub">Descarga TuMax en iOS o Android y haz tu primer escaneo.</p>
+                <div class="cta-row">
+                    <a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6782212658" target="_blank" rel="noopener noreferrer">
+                        <img src="images/badges/apple-es.svg" data-badge="apple" alt="Consíguelo en el App Store" data-i18n-attr="alt:store.app">
+                    </a>
+                    <a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.tumaxapp.tumax" target="_blank" rel="noopener noreferrer">
+                        <img src="images/badges/play-es.png" data-badge="play" alt="Consíguelo en Google Play" data-i18n-attr="alt:store.play">
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer class="main-footer">
-        <a href="mailto:main@tumaxapp.com">Contacto</a>
-        <a href="politica-de-privacidad.html">Política de Privacidad</a>
-        <a href="terminos-de-uso.html">Términos de Uso</a>
-        <div style="margin-top: 12px; font-size: 1.1rem; text-align: center;">
-            Propiedad y operado por GGGAM Entreprises LLC 3
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div class="footer-links">
+                <a href="politica-de-privacidad.html" data-i18n="footer.privacy">Privacidad</a>
+                <a href="terminos-de-uso.html" data-i18n="footer.terms">Términos</a>
+                <a href="mailto:main@tumaxapp.com" data-i18n="footer.contact">Contacto</a>
+            </div>
+            <div class="social">
+                <a href="https://www.instagram.com/tumax/" aria-label="Instagram" target="_blank" rel="noopener">
+                    <img src="images/instagram-svgrepo-com-white copy.svg" alt="">
+                </a>
+                <a href="https://www.tiktok.com/@tumax?lang=es" data-social="tiktok" aria-label="TikTok" target="_blank" rel="noopener">
+                    <img src="images/tiktok-outline-svgrepo-com-white copy.svg" alt="">
+                </a>
+            </div>
+            <p class="copyright" data-i18n="footer.copy">Propiedad y operado por GGGAM Enterprises LLC</p>
         </div>
     </footer>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
 </body>
-</html> 
+</html>
